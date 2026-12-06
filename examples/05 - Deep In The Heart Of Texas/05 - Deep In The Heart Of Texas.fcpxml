@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r0" name="FFVideoFormat1080p2997" frameDuration="1001/30000s" width="1920" height="1080"/>
+    <effect id="rfx" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+    <format id="r3" name="FFVideoFormatRateUndefined" frameDuration="1001/30000s" width="4032" height="3024"/>
+    <asset id="r2" name="02024-11-25_12-14-44.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/02024-11-25_12-14-44.JPG"/>
+    </asset>
+    <asset id="r4" name="1IMG_1817.HEIC" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/1IMG_1817.HEIC"/>
+    </asset>
+    <format id="r6" name="FFVideoFormatRateUndefined" frameDuration="1001/30000s" width="3120" height="2080"/>
+    <asset id="r5" name="1IMG_6139.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r6">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/1IMG_6139.JPG"/>
+    </asset>
+    <asset id="r7" name="2024-11-23_21-05-15.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-23_21-05-15.JPG"/>
+    </asset>
+    <format id="r9" name="FFVideoFormat1080p30" frameDuration="1/30s" width="1920" height="1080"/>
+    <asset id="r8" name="2024-11-23_21-08-32.MOV" start="0/1s" duration="299/30s" hasVideo="1" hasAudio="1" format="r9" audioSources="1" audioChannels="2">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-23_21-08-32.MOV"/>
+    </asset>
+    <asset id="r10" name="2024-11-23_22-05-54.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-23_22-05-54.JPG"/>
+    </asset>
+    <asset id="r11" name="2024-11-24_12-12-17.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-24_12-12-17.JPG"/>
+    </asset>
+    <asset id="r12" name="2024-11-24_13-08-23.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-24_13-08-23.JPG"/>
+    </asset>
+    <asset id="r13" name="2024-11-24_14-22-56.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-24_14-22-56.JPG"/>
+    </asset>
+    <asset id="r14" name="2024-11-24_18-22-44.MOV" start="0/1s" duration="254/30s" hasVideo="1" hasAudio="1" format="r9" audioSources="1" audioChannels="2">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-24_18-22-44.MOV"/>
+    </asset>
+    <asset id="r15" name="2024-11-24_14-46-41.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-24_14-46-41.JPG"/>
+    </asset>
+    <asset id="r16" name="2024-11-25_11-59-33.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-25_11-59-33.JPG"/>
+    </asset>
+    <format id="r18" name="FFVideoFormatRateUndefined" frameDuration="1001/30000s" width="6240" height="4160"/>
+    <asset id="r17" name="IMG_6212.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r18">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/IMG_6212.JPG"/>
+    </asset>
+    <asset id="r19" name="2024-11-25_14-24-39.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-25_14-24-39.JPG"/>
+    </asset>
+    <format id="r21" name="FFVideoFormatRateUndefined" frameDuration="1001/30000s" width="3024" height="4032"/>
+    <asset id="r20" name="2024-11-25_14-30-15.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r21">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-25_14-30-15.JPG"/>
+    </asset>
+    <asset id="r22" name="2024-11-26_14-23-56.MOV" start="0/1s" duration="204/30s" hasVideo="1" hasAudio="1" format="r9" audioSources="1" audioChannels="2">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-26_14-23-56.MOV"/>
+    </asset>
+    <asset id="r23" name="2024-11-25T11-29-25.HEIC" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-25T11-29-25.HEIC"/>
+    </asset>
+    <asset id="r24" name="2024-11-25T11-44-53.HEIC" start="0/1s" duration="0/1s" hasVideo="1" format="r21">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-25T11-44-53.HEIC"/>
+    </asset>
+    <asset id="r25" name="2024-11-26_14-24-27.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-26_14-24-27.JPG"/>
+    </asset>
+    <asset id="r26" name="2024-11-26_17-26-57.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-26_17-26-57.JPG"/>
+    </asset>
+    <asset id="r27" name="2024-11-26_15-10-57.MOV" start="0/1s" duration="130/30s" hasVideo="1" hasAudio="1" format="r9" audioSources="1" audioChannels="2">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-26_15-10-57.MOV"/>
+    </asset>
+    <asset id="r28" name="2024-11-26_20-15-49.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-26_20-15-49.JPG"/>
+    </asset>
+    <asset id="r29" name="2024-11-26T10-27-40.HEIC" start="0/1s" duration="0/1s" hasVideo="1" format="r21">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-26T10-27-40.HEIC"/>
+    </asset>
+    <asset id="r30" name="2024-11-27_14-07-26.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-27_14-07-26.JPG"/>
+    </asset>
+    <asset id="r31" name="2024-11-27_15-12-55.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-27_15-12-55.JPG"/>
+    </asset>
+    <asset id="r32" name="2024-11-26_20-16-07.MOV" start="0/1s" duration="102/30s" hasVideo="1" hasAudio="1" format="r9" audioSources="1" audioChannels="2">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-26_20-16-07.MOV"/>
+    </asset>
+    <asset id="r33" name="2024-11-28_13-50-14.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-28_13-50-14.JPG"/>
+    </asset>
+    <asset id="r34" name="2024-11-28_17-20-20.JPG" start="0/1s" duration="0/1s" hasVideo="1" format="r3">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/2024-11-28_17-20-20.JPG"/>
+    </asset>
+    <format id="r36" name="FFVideoFormatRateUndefined" frameDuration="1001/30000s" width="4624" height="3468"/>
+    <asset id="r35" name="20241124_100305.jpg" start="0/1s" duration="0/1s" hasVideo="1" format="r36">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/20241124_100305.jpg"/>
+    </asset>
+    <asset id="r37" name="20241125_155450.jpg" start="0/1s" duration="0/1s" hasVideo="1" format="r36">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Slideshows/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas/20241125_155450.jpg"/>
+    </asset>
+    <asset id="r38" name="05 - Deep In The Heart Of Texas.mp3" start="0/1s" duration="3653650/30000s" hasAudio="1" audioSources="1" audioChannels="2">
+      <media-rep kind="original-media" src="file:///C:/Events/2024%20Reunion/Music/05%20-%20Deep%20In%20The%20Heart%20Of%20Texas.mp3"/>
+    </asset>
+  </resources>
+  <library>
+    <event name="05 - Deep In The Heart Of Texas">
+      <project name="05 - Deep In The Heart Of Texas">
+        <sequence format="r0" duration="3636633/30000s" tcStart="108108000/30000s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <video ref="r2" name="02024-11-25_12-14-44.JPG" offset="108108000/30000s" start="0/1s" duration="165165/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="25.0000" right="22.2222" bottom="0.0000"/>
+                <pan-rect left="33.3333" top="31.2500" right="33.3333" bottom="6.2500"/>
+              </adjust-crop>
+              <asset-clip ref="r38" lane="-1" offset="0/30000s" name="05 - Deep In The Heart Of Texas.mp3" start="0/30000s" duration="3636633/30000s" enabled="1"/>
+            </video>
+            <transition name="Cross Dissolve" offset="108258150/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r4" name="1IMG_1817.HEIC" offset="108273165/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="20.2050" right="22.2222" bottom="4.7950"/>
+                <pan-rect left="40.8069" top="39.3370" right="41.7328" bottom="7.0916"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="108378270/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r5" name="1IMG_6139.JPG" offset="108393285/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="37.0508" top="25.1840" right="37.2787" bottom="16.6263"/>
+                <pan-rect left="13.8889" top="12.0913" right="13.8889" bottom="3.5337"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="108498390/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r7" name="2024-11-23_21-05-15.JPG" offset="108513405/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="17.7745" top="1.3805" right="53.3565" bottom="38.6307"/>
+                <pan-rect left="22.2222" top="8.8294" right="22.2222" bottom="16.1706"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="108618510/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <asset-clip ref="r8" name="2024-11-23_21-08-32.MOV" offset="108633525/30000s" start="45/30s" duration="120120/30000s" format="r9" tcFormat="NDF" enabled="1">
+              <conform-rate srcFrameRate="30"/>
+              <adjust-conform type="fit"/>
+            </asset-clip>
+            <transition name="Cross Dissolve" offset="108738630/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r10" name="2024-11-23_22-05-54.JPG" offset="108753645/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="12.1693" right="22.2222" bottom="12.8307"/>
+                <pan-rect left="35.5655" top="9.4076" right="35.5655" bottom="30.6036"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="108858750/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r11" name="2024-11-24_12-12-17.JPG" offset="108873765/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="46.4281" top="9.3702" right="24.7029" bottom="30.6409"/>
+                <pan-rect left="22.2222" top="9.7884" right="22.2222" bottom="15.2116"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="108978870/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r12" name="2024-11-24_13-08-23.JPG" offset="108993885/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="35.5655" top="9.9576" right="35.5655" bottom="30.0535"/>
+                <pan-rect left="22.2222" top="6.8708" right="22.2222" bottom="18.1292"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="109098990/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r13" name="2024-11-24_14-22-56.JPG" offset="109114005/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="9.3915" right="22.2222" bottom="15.6085"/>
+                <pan-rect left="43.2311" top="22.7001" right="27.8999" bottom="17.3111"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="109219110/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <asset-clip ref="r14" name="2024-11-24_18-22-44.MOV" offset="109234125/30000s" start="105/30s" duration="120120/30000s" format="r9" tcFormat="NDF" enabled="1">
+              <conform-rate srcFrameRate="30"/>
+              <adjust-conform type="fit"/>
+            </asset-clip>
+            <transition name="Cross Dissolve" offset="109339230/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r15" name="2024-11-24_14-46-41.JPG" offset="109354245/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="12.1032" right="22.2222" bottom="12.8968"/>
+                <pan-rect left="28.7481" top="16.7070" right="42.3829" bottom="23.3042"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="109459350/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r16" name="2024-11-25_11-59-33.JPG" offset="109474365/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="24.1237" right="22.2222" bottom="0.8763"/>
+                <pan-rect left="42.4824" top="30.3737" right="24.1843" bottom="7.1263"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="109579470/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r17" name="IMG_6212.JPG" offset="109594485/30000s" start="0/1s" duration="90090/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="17.1561" top="3.9384" right="45.2371" bottom="31.1578"/>
+                <pan-rect left="13.8889" top="6.5903" right="13.8889" bottom="9.0347"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="109669560/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r19" name="2024-11-25_14-24-39.JPG" offset="109684575/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="44.3738" top="11.0744" right="53.4106" bottom="43.9294"/>
+                <pan-rect left="22.2222" top="0.0000" right="22.2222" bottom="25.0000"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="109789680/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r20" name="2024-11-25_14-30-15.JPG" offset="109804695/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="51.3889" top="9.9708" right="51.3889" bottom="47.8417"/>
+                <pan-rect left="30.5203" top="0.0000" right="19.4100" bottom="28.0858"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="109909800/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <asset-clip ref="r22" name="2024-11-26_14-23-56.MOV" offset="109924815/30000s" start="49/30s" duration="120120/30000s" format="r9" tcFormat="NDF" enabled="1">
+              <conform-rate srcFrameRate="30"/>
+              <adjust-conform type="fit"/>
+            </asset-clip>
+            <transition name="Cross Dissolve" offset="110029920/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r23" name="2024-11-25T11-29-25.HEIC" offset="110044935/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="17.2619" right="22.2222" bottom="7.7381"/>
+                <pan-rect left="21.1179" top="42.3077" right="54.0958" bottom="-0.0000"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="110150040/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r24" name="2024-11-25T11-44-53.HEIC" offset="110165055/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="58.8914" top="41.0428" right="58.8914" bottom="25.2100"/>
+                <pan-rect left="51.3889" top="26.5129" right="51.3889" bottom="31.2996"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="110270160/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r25" name="2024-11-26_14-24-27.JPG" offset="110285175/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="10.1852" right="22.2222" bottom="14.8148"/>
+                <pan-rect left="35.5655" top="21.4850" right="35.5655" bottom="18.5262"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="110390280/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r26" name="2024-11-26_17-26-57.JPG" offset="110405295/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="11.0450" right="22.2222" bottom="13.9550"/>
+                <pan-rect left="29.4812" top="10.6268" right="41.6498" bottom="29.3843"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="110510400/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <asset-clip ref="r27" name="2024-11-26_15-10-57.MOV" offset="110525415/30000s" start="16/30s" duration="99099/30000s" format="r9" tcFormat="NDF" enabled="1">
+              <conform-rate srcFrameRate="30"/>
+              <adjust-conform type="fit"/>
+            </asset-clip>
+            <transition name="Cross Dissolve" offset="110610500/30000s" duration="28028/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r28" name="2024-11-26_20-15-49.JPG" offset="110624514/30000s" start="0/1s" duration="121121/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="22.0899" right="22.2222" bottom="2.9101"/>
+                <pan-rect left="47.2714" top="31.7998" right="35.2683" bottom="14.6287"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="110730620/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r29" name="2024-11-26T10-27-40.HEIC" offset="110745635/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="41.1077" top="41.1053" right="76.6750" bottom="25.1475"/>
+                <pan-rect left="51.3889" top="43.9345" right="51.3889" bottom="13.8780"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="110850740/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r30" name="2024-11-27_14-07-26.JPG" offset="110865755/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="15.8399" right="22.2222" bottom="9.1601"/>
+                <pan-rect left="38.0747" top="16.3602" right="29.5326" bottom="21.6689"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="110970860/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r31" name="2024-11-27_15-12-55.JPG" offset="110985875/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="18.6177" right="22.2222" bottom="6.3823"/>
+                <pan-rect left="44.2460" top="31.1177" right="44.6429" bottom="18.8823"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="111090980/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <asset-clip ref="r32" name="2024-11-26_20-16-07.MOV" offset="111105995/30000s" start="16/30s" duration="71071/30000s" format="r9" tcFormat="NDF" enabled="1">
+              <conform-rate srcFrameRate="30"/>
+              <adjust-conform type="fit"/>
+            </asset-clip>
+            <transition name="Cross Dissolve" offset="111163052/30000s" duration="28028/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r33" name="2024-11-28_13-50-14.JPG" offset="111177066/30000s" start="0/1s" duration="121121/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="16.1706" right="22.2222" bottom="8.8294"/>
+                <pan-rect left="35.5655" top="27.4704" right="35.5655" bottom="12.5407"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="111283172/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r34" name="2024-11-28_17-20-20.JPG" offset="111298187/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="11.5741" right="22.2222" bottom="13.4259"/>
+                <pan-rect left="35.5655" top="24.2130" right="35.5655" bottom="15.7981"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="111403292/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r35" name="20241124_100305.jpg" offset="111418307/30000s" start="0/1s" duration="120120/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="19.7232" right="22.2222" bottom="5.2768"/>
+                <pan-rect left="33.3333" top="25.9732" right="33.3333" bottom="11.5268"/>
+              </adjust-crop>
+            </video>
+            <transition name="Cross Dissolve" offset="111523412/30000s" duration="30030/30000s">
+              <filter-video ref="rfx" name="Cross Dissolve"/>
+            </transition>
+            <video ref="r37" name="20241125_155450.jpg" offset="111538427/30000s" start="0/1s" duration="165165/30000s" enabled="1">
+              <adjust-conform type="fit"/>
+              <adjust-crop mode="pan" enabled="1">
+                <pan-rect left="22.2222" top="0.0000" right="22.2222" bottom="25.0000"/>
+                <pan-rect left="39.1296" top="6.0730" right="31.9873" bottom="33.9303"/>
+              </adjust-crop>
+            </video>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

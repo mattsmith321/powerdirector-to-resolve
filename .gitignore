@@ -1,0 +1,4 @@
+conversions/
+.venv/
+__pycache__/
+*.pyc
