@@ -6,6 +6,8 @@ export_frames.py --ref reads frames from the first clip in that bin. Do this in 
 not in the project you are delivering.
 """
 import sys, os
+if len(sys.argv) < 2:
+    raise SystemExit(__doc__)
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))      # requirements_check.py
 sys.dont_write_bytecode = True
 import requirements_check

@@ -1,6 +1,8 @@
 """Export an explicit list of frames from the current timeline or from the reference clip.
 Usage: python extra_frames.py <out_dir> <tag|ref> <f1,f2,...> [--project NAME]"""
 import sys, os
+if len(sys.argv) < 4:
+    raise SystemExit(__doc__)
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))      # requirements_check.py
 sys.dont_write_bytecode = True
 import requirements_check

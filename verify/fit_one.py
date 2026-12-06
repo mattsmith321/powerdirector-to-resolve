@@ -1,4 +1,11 @@
+"""Measure where a photo sits in exported Resolve frames (the environment's Python).
+
+Usage: python fit_one.py <source photo> <exported frame.jpg> [<another frame.jpg> ...]
+Prints, per frame, the fitted width of the photo on screen and its offset from the centre.
+"""
 import sys, os, numpy as np
+if len(sys.argv) < 3:
+    raise SystemExit(__doc__)
 from PIL import Image, ImageOps
 import pillow_heif
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))

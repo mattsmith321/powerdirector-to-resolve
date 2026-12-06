@@ -4,6 +4,8 @@ Usage: python export_frames.py <plan.json> <out_dir> <tag> <timeline_name|-> [--
 The project currently open in Resolve is used.
 """
 import sys, os
+if len(sys.argv) < 5:
+    raise SystemExit(__doc__)
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))      # requirements_check.py
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True

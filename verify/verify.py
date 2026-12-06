@@ -10,6 +10,8 @@ For every test frame it reports
   mad(mine,ref): direct difference between the two frames (0 = identical, ~0.1 is a close match)
 """
 import sys, os, json
+if len(sys.argv) < 5:
+    raise SystemExit(__doc__)
 import numpy as np
 from PIL import Image, ImageOps
 import pillow_heif

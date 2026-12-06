@@ -5,6 +5,8 @@ Reports, per test frame: fitted displayed image width Dw (px at 1920x1080), cent
 next to the Zoom/Pan/Tilt the plan asked for at that frame.
 """
 import sys, os, json
+if len(sys.argv) < 5:
+    raise SystemExit(__doc__)
 import numpy as np
 from PIL import Image, ImageOps
 import pillow_heif
